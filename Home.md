@@ -4,7 +4,16 @@ Welcome to the SotonPrototypesUpdateSite wiki!
 
 - For each repository, the script will do the following.
   + Clone the latest snapshot of the repository
-  + Replace the pom.xml with the pom.xml.latest (The difference is that the latest will use the latest update site rather than the releases update site).
-  + Build the repository using maven
+  + Build the snapshot repository using maven
 
 - Build the latest update site using maven.
+
+
+
+ Public Lastest: A - 1.0.0
+                 B <- A 1.0.0 
+
+ Latest A - 2.0.0
+        B <- A 2.0.0
+
+ Build latest A first then build latest B
